@@ -37,3 +37,8 @@ alpha awake time = 0:21:1:265 = 1.459797%
 beta awake time = 0:20:26:536 = 1.419602%
 avg time to transmit packet = 0:0:47:294
 ```
+
+Sleep amount and time to transmit packets are exponentially related.
+
+
+
