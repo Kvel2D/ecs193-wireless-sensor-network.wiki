@@ -2,16 +2,16 @@
 
 ```
 INPUTS
-tx range = (2000, 3000)
-rx range = (2000, 3000)
+tx range = (2500, 3000)
+rx range = (2500, 3000)
 simulation time = 24:0:0:0
 time between packets = 0:15:0:0
 
 OUTPUTS
-packets transmitted = 96/96
-alpha awake time = 0:7:15:164 = 0.503662%
-beta awake time = 0:5:10:730 = 0.359641%
-avg time to transmit `packet = 0:10:56:834
+packets transmitted = 95/96
+alpha awake time = 0:7:19:761 = 0.508983%
+beta awake time = 0:4:44:789 = 0.329617%
+avg time to transmit packet = 0:15:9:451
 ------------------------------------------
 INPUTS
 tx range = (2000, 3000)
