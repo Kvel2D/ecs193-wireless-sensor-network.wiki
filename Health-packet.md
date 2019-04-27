@@ -1,0 +1,1 @@
+Health Packet is used to determine the relay and gateway notes still alive or not.
