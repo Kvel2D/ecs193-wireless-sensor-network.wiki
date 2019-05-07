@@ -15,3 +15,7 @@
 **RX_RATE** - average sleep time when the mode is in RX(receive mode). In milliseconds. 
 
 **TX_RATE** - average sleep time when the mode is in RX(receive mode). In milliseconds.
+
+Make sure that the type of number constants matches your intention. By default, Arduino number constants are of int16 type, so this constant will result in a bug: (1000 * 60 * 5). The max int value is 65536 and you’ll get an overflow.
+(1000ul * 60ul * 5ul) works correctly.
+
