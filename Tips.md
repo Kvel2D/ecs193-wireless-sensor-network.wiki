@@ -1,5 +1,5 @@
 ### Serial
-Print to Serial without anything reading the Serial is bad, causes Arduino to work incorrectly, with hangups and other bad stuff. This means that all nodes except gateway must print nothing, which is done by setting PRINT_DEBUG to false.
+Print to Serial without anything reading the Serial is bad, causes Arduino to work incorrectly, with hangups and other bad stuff. This means that all nodes except gateway must print nothing, which is done by setting **PRINT_DEBUG** to false.
 
 ### sprintf %u vs %lu
 If you sprintf “%u,%u” for (uint32, uint16), then you get “uint32, 0”, because uint32 needs “%lu” format
