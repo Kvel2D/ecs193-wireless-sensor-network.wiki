@@ -1,4 +1,4 @@
-The simulation is useful for determining RX_RATE and TX_RATE for a particular average transmission time that you require. It can also be used for balancing transmission time and power usage but current deployment doesn't use batteries, so this feature is not fully developed.
+The simulation is useful for determining RX_RATE and TX_RATE for a particular average packet age that you require. It can also be used for balancing packet age and power usage but current deployment doesn't use batteries, so this feature is not fully developed.
 
 ### How to use the simulation
 
@@ -23,5 +23,6 @@ After this the general process is finding the rates that are safely below your r
 Note that this simulation doesn't mirror the real Arduino behavior completely.
 * It doesn't simulate multiple children interference accurately. This means that the resulting average packet ages are slightly lower than they will be in reality.
 * It doesn't simulate chaining. This means that congested networks will perform slightly better in reality.
+* The awake ratios are purely time-based. Real Arduino boards use different amounts of power for transmitting and receiving.
 
 
