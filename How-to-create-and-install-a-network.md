@@ -14,6 +14,8 @@ Tree network structure is defined in tree_data.h. Each node is assigned 3 variab
 4) Fill in variables in tree_data.h for all the nodes in the network.
 6) Now you should flash all of the nodes with the node sketch + tree_data.h that has the tree structure. 
 
+Note that id restriction of 0-128 for sensor nodes and 129-254 for relay nodes is caused by the convention in current Raspberry Pi library.
+
 ## Testing connection link strength
 Before actually setting up the network it is recommended to check the quality of connection links. If they are too far away or there are obstacles between them, the connection quality decreases with a possibility of no connection at all. To test this, setup a simple network of two nodes, one sensor child node and one receiving parent and move them in the positions of the connection link. You should also increase the RX_RATE, TX_RATE and PACKET_PERIOD so that transmissions happen more often and you can test quickly.
 
