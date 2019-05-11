@@ -10,8 +10,9 @@ Make sure that the type of number constants matches your intention. By default, 
 `(1000 * 60 * 5)` < this will result in a bug  
 `(1000ul * 60ul * 5ul)` < correct
 
-### Millis() overflow safety
-Millis() is uint32 so it’s maximum is 4bil ms which is ~50 days. Some code is overflow safe, other is not. Read this [thread](https://arduino.stackexchange.com/questions/12587/how-can-i-handle-the-millis-rollover) for more info or search online.
+### Overflow safety  
+Millis() is uint32 so it’s maximum is 4bil ms which is ~50 days. Some code is overflow safe, other is not. Read this [thread](https://arduino.stackexchange.com/questions/12587/how-can-i-handle-the-millis-rollover) for more info or search online.  
+All other variables that have potential to overflow should be handled so that overflow doesn't caused undefined behavior.
 
 ### RAM
 Use free_ram() function to check for available RAM. Try to stay as far away as possible from running out. Also remember that various functions in the main code and libraries occupy extra RAM when their variables are on the stack.
@@ -29,3 +30,6 @@ Arduino boards do have a short period after startup where they do not run the cu
 
 ### Arduino IDE
 The Arduino IDE is not very good. Sometimes it will fail to upload or fail to connect to a USB port or fail to compile perfectly fine code. The usual fix is to close and reopen the IDE. This is the first thing you should attempt before looking for any further problems with hardware/software.
+
+### Long USB cables
+Some long USB cables are too long and won't transmit serial data correctly but will transmit power. You should keep this in mind and if you are using a cable like that to power a node you should make sure to leave a way to disconnect the long cable and plug the board to a good cable for reflashing purposes. Also keep this in mind for the cable between the gateway node and Raspberry Pi - you should check that this cable transmits serial data correctly.
