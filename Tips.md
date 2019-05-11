@@ -18,3 +18,14 @@ Use free_ram() function to check for available RAM. Try to stay as far away as p
 
 ### Debugging nodes
 If a node stops working or appears to be down, the fastest way to check it's status is to "spy" with another node. For example, if you have a network like this `1->2->3` and node #2 appears to be down, you can make another node that pretends to be node #1 and sends packets to node #2. You can similarly spy by making a node listen to another node.
+
+### Failure to upload arduino sketch
+It's possible to get the board to a state where it will fail to upload a sketch. This is primarily caused by a program that was uploaded to the board previously now interfering with the upload process of a new program. You press upload button in Arduino IDE, code compiles then starts uploading ("Uploading") and fails after some time (no "Done Uploading" message). You might also see that the red LED on the board is flashing(meaning the usual upload process is underway) but then the LED abruptly turns off right when the upload process fails on the IDE.
+There are a number of ways that this can happen:
+1. The code on the board sleeps the board immediately which disconnects the board's Serial, interrupting the upload process. This is why in the current code the board doesn't sleep for real for the first minute.
+2. The code on the board causes a crash or some other significant failure
+
+Arduino boards do have a short period after startup where they do not run the current program and can be flashed(uploaded). This period is *short* though and compounded with how slow the Arduino IDE is this leads to a situation where you have to time a board restart and upload process just right so that they can happen before the board starts running the current program and the upload process fails. Restarting via the reset button also doesn't work that well, it's better to unplug and replug the usb cable. In general, just know that this is not an unsolvable problem, you just have to avoid writing code that causes this and if you do end up doing it, you'll have to time the upload process together with a restart which might take a bunch of tries and is very annoying.
+
+### Arduino IDE
+The Arduino IDE is not very good. Sometimes it will fail to upload or fail to connect to a USB port or fail to compile perfectly fine code. The usual fix is to close and reopen the IDE. This is the first thing you should attempt before looking for any further problems with hardware/software.
