@@ -22,6 +22,8 @@ Before actually setting up the network it is recommended to check the quality of
 ## Updating the tree
 If you need to change the layout of the tree, you should repeat the above steps. It is not necessary to reflash the whole network of nodes, especially if the change is small. In general, the most you need to do is reflash the direct neighbors of the node - it's parent and children. If you need to add a new sensor node, then you only need to flash that new sensor node and the parent that it connects to, other nodes in the network will continue working without knowing about the modification. If you are not sure you can always reflash the whole network as a last resort.
 
+If you have changed the software of Arduino boards, you will need to reflash the whole network, otherwise nodes might be incompatible. It depends on the degree of software changes of course but something like changing the format of the packet will require a full reflash for sure.
+
 ## Troubleshooting
 Here are some things you should check for if the a node is not working:
 * Confirm that an id is written to the board and that it's correct.
