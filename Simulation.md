@@ -27,3 +27,5 @@ Note that this simulation doesn't mirror the real Arduino behavior completely.
 * The awake ratios are purely time-based. Real Arduino boards use different amounts of power for transmitting and receiving, so you will need to factor this into your power usage calculations.
 * It simulates the network with the assumption that all links have perfect connection quality. In a real setup connection quality can be decreased by distance or obstacles.
 
+In general the simulation average packet ages underestimate the reality by 10-20%.
+
