@@ -11,7 +11,7 @@
 | 130     | relay  | 254            |
 | 254     | gateway| none           |
 
-### All possible nodes
+### All possible nodes (in progress)
 
 | node id | type   | parent of node |
 |---------|--------|----------------|
