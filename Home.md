@@ -3,7 +3,7 @@ Welcome to the ecs193-wireless-sensor-network wiki!
 ## For users
 
 - [[Tree structure]]
-- [[How to upload new nodes]]
+- [[How to add new nodes]]
 
 ## For programmers
 
