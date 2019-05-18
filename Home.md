@@ -2,7 +2,7 @@ Welcome to the ecs193-wireless-sensor-network wiki!
 
 ## For users
 
-- [[Current tree structure]]
+- [[Tree table]]
 
 ## For programmers
 
