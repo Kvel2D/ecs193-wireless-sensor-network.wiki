@@ -4,6 +4,7 @@ Welcome to the ecs193-wireless-sensor-network wiki!
 
 - [[Tree structure]]
 - [[How to add new nodes]]
+- [[How to flash nodes]]
 - [[Libraries]]
 
 ## In depth
