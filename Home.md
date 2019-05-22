@@ -1,13 +1,13 @@
 Welcome to the ecs193-wireless-sensor-network wiki!
 
-## For users
+## Basics
 
 - [[Tree structure]]
 - [[How to add new nodes]]
-
-## For programmers
-
 - [[Libraries]]
+
+## In depth
+
 - [[How to create and install a network]]
 - [[Flags and constants]]
 - [[Packet format]]
