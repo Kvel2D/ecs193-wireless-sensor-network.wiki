@@ -1,0 +1,3 @@
+Nodes with the `has_sensor` flag enabled create new data packets every `PACKET_PERIOD` (ms). Relay nodes (nodes with no sensors that pass along data packets) will generate a health packet every `HEALTH_PACKET_PERIOD` (ms).
+
+Currently, the gateway node will generate a health packet on reset, but never again. If something is wrong with the network, start by resetting the gateway node, then work your way down.
